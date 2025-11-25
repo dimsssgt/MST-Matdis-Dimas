@@ -1,0 +1,208 @@
+* {
+  font-family: Poppins;
+}
+.bg-gray-50 {
+  background: #f7f7f7;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Title */
+.text-xl {
+  font-size: 24px;
+}
+.font-bold {
+  font-weight: bold;
+}
+.text-center {
+  text-align: center;
+}
+.text-gray-800 {
+  color: #333;
+}
+.text-gray-600 {
+  color: #666;
+}
+.text-sm {
+  font-size: 14px;
+}
+.mb-2 {
+  margin-bottom: 10px;
+}
+.mb-4 {
+  margin-bottom: 18px;
+}
+
+/* Flex utilities */
+.flex {
+  display: flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.justify-center {
+  justify-content: center;
+}
+.gap-2 {
+  gap: 8px;
+}
+.gap-4 {
+  gap: 16px;
+}
+.mt-2 {
+  margin-top: 12px;
+}
+.mt-3 {
+  margin-top: 16px;
+}
+.mt-4 {
+  margin-top: 22px;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.px-3 {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.py-1\.5 {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.rounded {
+  border-radius: 6px;
+}
+.text-sm {
+  font-size: 14px;
+}
+.font-medium {
+  font-weight: 600;
+}
+.border {
+  border: 1px solid #cfcfcf;
+}
+
+/* Button states */
+.bg-blue-600 {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+.bg-orange-500 {
+  background: #f97316;
+  color: white;
+  border: none;
+}
+.bg-green-600 {
+  background: #16a34a;
+  color: white;
+  border: none;
+}
+.bg-purple-600 {
+  background: #9333ea;
+  color: white;
+  border: none;
+}
+.bg-purple-600:hover {
+  background: #7e22ce;
+  border: none;
+}
+.bg-gray-600 {
+  background: #4b5563;
+  color: white;
+  border: none;
+}
+
+/* Cards */
+.bg-white {
+  background: white;
+}
+.shadow,
+.shadow-lg {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.rounded-lg {
+  border-radius: 10px;
+}
+.p-3 {
+  padding: 12px;
+}
+.p-4 {
+  padding: 18px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.gap-3 {
+  gap: 12px;
+}
+
+/* Statistic backgrounds */
+.bg-orange-50 {
+  background: #fff4e6;
+  padding: 15px;
+}
+.bg-green-50 {
+  background: #e9fce9;
+  padding: 15px;
+}
+.bg-blue-50 {
+  background: #e7efff;
+  padding: 15px;
+}
+
+/* Width & height for legend icons */
+.w-6 {
+  width: 24px;
+}
+.h-6 {
+  height: 24px;
+}
+.h-4 {
+  height: 16px;
+}
+.w-4 {
+  width: 16px;
+}
+.rounded-full {
+  border-radius: 50%;
+}
+
+/* Animation (replace animate-pulse) */
+.animate-pulse {
+  animation: pulse 0.5s infinite alternate;
+}
+@keyframes pulse {
+  from { opacity: .4; }
+  to { opacity: 1; }
+}
+
+/* Misc */
+.min-h-screen {
+  min-height: 100vh;
+}
+.text-blue-600 {
+  color: #2563eb;
+}
+.text-orange-600 {
+  color: #f97316;
+}
+.text-green-600 {
+  color: #16a34a;
+}
+.font-semibold {
+  font-weight: 600;
+}
+
+.statis{
+  padding: 20px;
+}
